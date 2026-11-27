@@ -75,7 +75,8 @@ for char, code in huffman_codes.items():
 
 ## Output:
 
-<img width="296" height="323" alt="image" src="https://github.com/user-attachments/assets/55e0f4a6-b5f4-4b94-a40c-a215e71b5a29" />
+<img width="287" height="272" alt="image" src="https://github.com/user-attachments/assets/4e20e079-d2b5-44b2-9bb6-cbe12826296d" />
+
 
 
 
